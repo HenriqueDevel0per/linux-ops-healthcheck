@@ -1,0 +1,7 @@
+{
+  "cpu_load_1m_max": 2.0,
+  "memory_used_percent_max": 80.0,
+  "disk_used_percent_max": 85.0,
+  "max_error_logs": 3,
+  "max_critical_logs": 1
+}
