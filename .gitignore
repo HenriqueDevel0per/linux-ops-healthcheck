@@ -1,0 +1,13 @@
+# Saidas geradas em tempo de execucao
+output/*.json
+output/*.env
+output/*.txt
+output/*.tmp
+
+# Cache e ambiente virtual do Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Variaveis de ambiente locais
+.env
